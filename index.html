@@ -14,11 +14,11 @@
   <meta name="twitter:card" content="summary">
   <link rel="stylesheet" href="assets/css/folio.css">
   <link rel="stylesheet" href="assets/css/pages/folio-work.css">
-  <link rel="stylesheet" href="assets/css/pages/folio-pages.css">
+  <link rel="stylesheet" href="assets/css/pages/folio-pages.css?v=2">
   <script defer src="assets/js/folio-particles.js"></script>
   <script defer src="assets/js/folio-work.js"></script>
   <script defer src="assets/js/folio-scenes.js"></script>
-  <script defer src="assets/js/folio-pages.js"></script>
+  <script defer src="assets/js/folio-pages.js?v=2"></script>
 </head>
 <body id="top" class="vortex folio"><a class="skip" href="#main">Skip to content</a>
 <div class="page">
@@ -313,15 +313,15 @@
 <section class="trial splitRow" id="trial0">
 <div><span class="kicker">Interactive example · Sample data</span>
 <h3>Move the decision boundary</h3>
-<p>Change the minimum confidence for this example prediction. Below the cut-off, the app would return “unknown”. Other checks are held constant.</p>
+<p>Lower the cut-off to see which labels qualify. Blue bars show every score at or above the line. The readout names the lowest qualifying score. If none qualify, the result is “Unknown”.</p>
 </div>
 <div class="widget">
 <div class="scoreBars">
-<div><span>Early blight</span><i><b style="width:72%"></b></i><strong>72%</strong>
+<div><span>Early blight</span><i><b></b></i><strong>72%</strong>
 </div>
-<div><span>Late blight</span><i><b style="width:19%"></b></i><strong>19%</strong>
+<div><span>Late blight</span><i><b></b></i><strong>19%</strong>
 </div>
-<div><span>Healthy</span><i><b style="width:9%"></b></i><strong>9%</strong>
+<div><span>Healthy</span><i><b></b></i><strong>9%</strong>
 </div>
 </div>
 <label class="barLabel" for="minimum">Confidence cut-off <output id="cut">75%</output>

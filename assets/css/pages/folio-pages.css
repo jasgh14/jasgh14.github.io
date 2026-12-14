@@ -73,7 +73,12 @@ footer{font-size:12px}footer .icon{width:14px}
 .widget .range,.widget .answer,.minor{color:var(--blue)}
 .widget .answer{margin-top:18px;font-weight:550;font-size:clamp(17px,1.45vw,24px);line-height:1.3}
 .scoreBars>div{display:grid;grid-template-columns:96px 1fr 42px;align-items:center;gap:18px;font-size:15px;margin:14px 0}
-.scoreBars strong{font:14px Mono;text-align:right}.scoreBars i{background:#183fd024;height:11px}.scoreBars b{display:block;background:var(--blue);height:100%}
+.scoreBars strong{font:14px Mono;text-align:right}
+.scoreBars i{position:relative;background:#183fd024;height:11px}
+.scoreBars i::after{content:"";position:absolute;left:var(--cutoff);top:-4px;bottom:-4px;width:2px;transform:translateX(-1px);background:var(--ink);box-shadow:0 0 0 1px var(--canvas)}
+.scoreBars b{display:block;background:#909db8;height:100%}
+.scoreBars .qualified{color:var(--blue);font-weight:650}
+.scoreBars .qualified b{background:var(--blue)}
 .barLabel{border-top:1px solid var(--hair);padding-top:19px;margin-top:32px;font-size:15px}
 .widget .range{margin-top:8px}
 .queueTitle{padding-bottom:14px;font-size:14px}

@@ -24,4 +24,13 @@ The original projects.html, cv.html and contact.html URLs forward to their secti
 
 ## Quick checks
 
-Open each project on desktop and mobile and check keyboard navigation, reduced motion, the CV download and the contact links. On the plant disease page, the 72% sample should be accepted for cut-offs from 0% through 72% and show "Unknown" from 73% through 100%. The default is 75%.
+Open each project on desktop and mobile and check keyboard navigation, reduced motion, the CV download and the contact links.
+
+On the plant disease page, the confidence cut-off defaults to 75%. All scores at or above the cut-off turn blue. The readout identifies the lowest qualifying score in this sample.
+
+| Cut-off | Readout |
+| --- | --- |
+| 0–9% | Healthy |
+| 10–19% | Late blight |
+| 20–72% | Early blight |
+| 73–100% | Unknown |

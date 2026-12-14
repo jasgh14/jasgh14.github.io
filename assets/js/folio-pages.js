@@ -124,11 +124,21 @@ group($('.skills'),i=>{
 })
 $('.skills button').click()
 const cut=$('#minimum')
+const scoresByLabel=all('.scoreBars > div').map(row=>{
+ const score=parseFloat(row.querySelector('strong').textContent)
+ row.querySelector('b').style.width=score+'%'
+ return {row,score,label:row.querySelector('span').textContent}
+}).sort((a,b)=>a.score-b.score)
 cut.oninput=()=>{
  const n=Number(cut.value)
  $('#cut').textContent=n+'%'
  cut.setAttribute('aria-valuetext', n+'%')
- $('#decision').textContent=n>72?'Unknown · 72% falls below '+n+'%.':'Early blight · 72% meets the '+n+'% cut-off.'
+ $('.scoreBars').style.setProperty('--cutoff',n+'%')
+ scoresByLabel.forEach(({row,score})=>row.classList.toggle('qualified',score>=n))
+ const match=scoresByLabel.find(({score})=>score>=n)
+ $('#decision').textContent=match
+  ? match.label+' · '+match.score+'% meets the cut-off.'
+  : 'Unknown · All scores fall below the cut-off.'
 }
 cut.oninput()
 let queue=[]
